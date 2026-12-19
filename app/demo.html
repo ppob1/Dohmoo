@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh"><meta charset="utf-8">
+<title>LocalPilot 演示页</title>
+<style>
+body{font:17px/1.8 "Microsoft YaHei UI",sans-serif;color:#122d36;background:#eff4f3;margin:0}
+main{width:min(80vw,820px);margin:6vh auto}header{display:flex;justify-content:space-between;color:#28736a;font-weight:bold;letter-spacing:1px}section{margin:24px 0;background:#fff;padding:32px 44px 40px;border-radius:22px;box-shadow:0 1px 6px #04362a0d}
+h1{font-size:38px;letter-spacing:-1px;margin:0}small{color:#437571;font-weight:bold}p{margin:0 0 20px;color:#49626b}button{font:inherit;font-weight:bold;background:#096e60;color:white;border:none;border-radius:10px;padding:8px 26px;cursor:pointer}button:hover{background:#005043}
+article{margin-top:22px;border-top:1px solid #ddd;padding-top:18px;white-space:pre-line}
+</style>
+<main><header><span>LocalPilot</span><span>离线练习页</span></header>
+<section><small>周六上午　/　城市散步</small><h1>河边看鸟笔记</h1><p>沿河岸步行三公里，记录白鹭、夜鹭和翠鸟的活动。</p>
+<button onclick="show()">查看详情</button><article hidden></article></section></main>
+<script>
+function show(){
+let box=document.querySelector("article");box.hidden=false;
+let code=Math.floor(100000+Math.random()*900000);
+document.title="LocalPilot 演示页 · "+code;
+box.innerText="观察编号 "+code+"\n集合地点　南门步道入口\n07:30　沿堤岸往东，观察浅滩上的白鹭。\n08:10　在芦苇旁停留十分钟，留意低飞的翠鸟。\n08:40　到树荫下整理照片和笔记，把拍摄时间和地点写清楚。\n09:15　从木桥返回，路上不要惊扰水鸟。\n\n随身物品　望远镜、饮用水、笔记本和铅笔。若下雨，集合地点改到桥下。";
+}
+</script></html>

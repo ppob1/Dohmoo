@@ -1,0 +1,17 @@
+{
+  "api": "basalt",
+  "port": 8082,
+  "model": "qwen4-abliterated-basalt",
+  "voice": "models",
+  "blender": "",
+  "browser": "",
+  "basalt_log": "",
+  "dsh_runtime": "",
+  "dsh_home": "",
+  "dsh_workspace": "",
+  "dsh_python": "",
+  "tts_python": "",
+  "tts_packages": "",
+  "tts_model": "",
+  "gem_url": ""
+}
